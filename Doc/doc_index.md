@@ -12,8 +12,8 @@ F3 Speedometer is a zero-dependency client mod for Minecraft 26.2 that integrate
 - [Developer & Architecture Guide](Develop/index.md)
 
 ## 💻 Key Source Files
-- [F3SpeedometerMod.java](../f3-speedometer/src/main/java/net/instantgratification/f3speedometer/F3SpeedometerMod.java)
-- [F3SpeedometerClient.java](../f3-speedometer/src/main/java/net/instantgratification/f3speedometer/client/F3SpeedometerClient.java)
-- [DebugEntrySpeedometer.java](../f3-speedometer/src/main/java/net/instantgratification/f3speedometer/client/DebugEntrySpeedometer.java)
-- [DebugScreenEntriesMixin.java](../f3-speedometer/src/main/java/net/instantgratification/f3speedometer/mixin/DebugScreenEntriesMixin.java)
-- [DebugScreenEntryListMixin.java](../f3-speedometer/src/main/java/net/instantgratification/f3speedometer/mixin/DebugScreenEntryListMixin.java)
+- [SpeedometerMod.java](../Speedometer%20v26.3/src/main/java/net/vanillaoutsider/speedometer/SpeedometerMod.java)
+- [SpeedometerClient.java](../Speedometer%20v26.3/src/main/java/net/vanillaoutsider/speedometer/client/SpeedometerClient.java)
+- [DebugEntrySpeedometer.java](../Speedometer%20v26.3/src/main/java/net/vanillaoutsider/speedometer/client/DebugEntrySpeedometer.java)
+- [DebugScreenEntriesMixin.java](../Speedometer%20v26.3/src/main/java/net/vanillaoutsider/speedometer/mixin/DebugScreenEntriesMixin.java)
+- [DebugScreenEntryListMixin.java](../Speedometer%20v26.3/src/main/java/net/vanillaoutsider/speedometer/mixin/DebugScreenEntryListMixin.java)
