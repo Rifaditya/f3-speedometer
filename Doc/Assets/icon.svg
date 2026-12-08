@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128">
+  <!-- VO: Speedometer | Dasik Studio Vector Icon -->
+  <rect width="128" height="128" fill="#2A2C2E"/>
+  
+  <!-- Gauge outer ring arc -->
+  <path d="M24 84 A44 44 0 1 1 104 84" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="square"/>
+  <!-- Inner segmented ticks -->
+  <line x1="34" y1="74" x2="41" y2="71" stroke="#A7AFB9" stroke-width="4"/>
+  <line x1="36" y1="50" x2="43" y2="54" stroke="#A7AFB9" stroke-width="4"/>
+  <line x1="64" y1="33" x2="64" y2="41" stroke="#A7AFB9" stroke-width="4"/>
+  <line x1="92" y1="50" x2="85" y2="54" stroke="#A7AFB9" stroke-width="4"/>
+  <line x1="94" y1="74" x2="87" y2="71" stroke="#FFFFFF" stroke-width="5"/>
+  <!-- Sharp needle pointing high speed -->
+  <polygon points="60,82 68,82 93,48 89,45" fill="#FFFFFF"/>
+  <circle cx="64" cy="82" r="9" fill="#FFFFFF"/>
+  <circle cx="64" cy="82" r="4" fill="#2A2C2E"/>
+  <!-- Speed bar base -->
+  <rect x="34" y="98" width="60" height="7" rx="2" fill="#A7AFB9"/>
+
+</svg>
