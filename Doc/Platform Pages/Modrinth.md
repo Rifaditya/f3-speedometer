@@ -2,7 +2,7 @@
     <img src="https://img.shields.io/badge/Platform-Fabric-blue?style=for-the-badge&logo=fabric" alt="Fabric">
     <img src="https://img.shields.io/badge/Minecraft-1.20.1_--_26.x-brightgreen?style=for-the-badge" alt="Minecraft 1.20.1 - 26.x">
     <img src="https://img.shields.io/badge/Language-Java_17+-orange?style=for-the-badge&logo=java" alt="Java 17+">
-    <img src="https://img.shields.io/badge/License-GPLv3-green?style=for-the-badge" alt="License">
+    <img src="https://img.shields.io/badge/License-DSRL_v1.0-green?style=for-the-badge" alt="License">
 </p>
 
 # ⚡ Speedometer
@@ -145,7 +145,7 @@ If you enjoy **Speedometer** and the **Vanilla Outsider** philosophy, consider f
 | :--- | :--- |
 | **Creator** | Dasik (Rifaditya) |
 | **Collection** | Vanilla Outsider |
-| **License** | GNU GPLv3 |
+| **License** | [Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/) |
 
 ---
 
