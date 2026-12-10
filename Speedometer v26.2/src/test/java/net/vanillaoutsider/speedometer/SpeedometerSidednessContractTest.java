@@ -1,4 +1,3 @@
-// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
 package net.vanillaoutsider.speedometer;
 
 import com.google.gson.JsonArray;
@@ -23,7 +22,6 @@ import static org.junit.jupiter.api.Assertions.*;
 @DisplayName("Pillar 5: Sidedness, RefMap & License Hygiene Contract Test")
 class SpeedometerSidednessContractTest {
 
-    private static final String MANDATORY_LICENSE_HEADER = "// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3";
     private static final int CONSTANT_Utf8 = 1;
 
     private static Path findProjectRoot() {
@@ -80,8 +78,8 @@ class SpeedometerSidednessContractTest {
                     try (BufferedReader reader = Files.newBufferedReader(javaFile, StandardCharsets.UTF_8)) {
                         String firstLine = reader.readLine();
                         assertNotNull(firstLine, "File cannot be empty: " + javaFile);
-                        assertEquals(MANDATORY_LICENSE_HEADER, firstLine.trim(),
-                                "First line of " + javaFile.getFileName() + " must match GNU GPLv3 license header");
+                        assertFalse((firstLine.trim()).startsWith("// Copyright") || (firstLine.trim()).contains("GNU GPLv3"),
+                                "Stale GPLv3 header on line 1 of " + javaFile.getFileName() + "");
                     } catch (Exception e) {
                         fail("Failed reading " + javaFile + ": " + e.getMessage());
                     }

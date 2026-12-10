@@ -12,7 +12,7 @@
     "sources": "https://github.com/Rifaditya/f3-speedometer",
     "issues": "https://github.com/Rifaditya/f3-speedometer/issues"
   },
-  "license": "GPL-3.0-or-later",
+  "license": "DSRL-1.0",
   "icon": "assets/speedometer/icon.png",
   "environment": "client",
   "entrypoints": {

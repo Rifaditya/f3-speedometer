@@ -38,4 +38,4 @@ A lightweight, **100% Zero-Dependency** Minecraft client mod. **Player Speed but
 ---
 
 ## 📄 License
-Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
+Copyright (C) 2026 Dasik (Rifaditya) | DSRL v1.0

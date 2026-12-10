@@ -1,4 +1,3 @@
-// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
 package net.vanillaoutsider.speedometer;
 
 import com.google.gson.JsonElement;
@@ -50,7 +49,7 @@ class SpeedometerAssetTranslationTest {
 
         assertEquals("speedometer", rootJson.get("id").getAsString());
         assertEquals("client", rootJson.get("environment").getAsString());
-        assertEquals("GPL-3.0-or-later", rootJson.get("license").getAsString());
+        assertEquals("DSRL-1.0", rootJson.get("license").getAsString());
 
         assertTrue(rootJson.has("custom"), "fabric.mod.json must have 'custom' block");
         JsonObject custom = rootJson.getAsJsonObject("custom");
